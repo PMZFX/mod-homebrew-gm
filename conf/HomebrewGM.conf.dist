@@ -1,0 +1,7 @@
+# Homebrew GM server bridge
+
+# Enable the structured GM addon protocol.
+HomebrewGM.Enable = 1
+
+# Log protocol packets as well as the always-on action audit records.
+HomebrewGM.EnableConsoleLogs = 0

@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: Homebrew GM
+## Notes: GM player, Playerbot, spell, item, travel, and command suite for AzerothCore
+## Author: HomebrewGM contributors
+## Version: 1.0.0
+## OptionalDeps: AtlasLoot
+## SavedVariables: HomebrewGMDB
+
+HomebrewGM_Comm.lua
+HomebrewGM.lua
