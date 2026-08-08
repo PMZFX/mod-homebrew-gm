@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 - 2026-08-08
+
+- Added PMZFX publisher branding to public documentation, addon metadata, and
+  unobtrusive in-game presentation.
+- Preserved all addon folders, SavedVariables, commands, configuration keys,
+  server identifiers, and bridge behavior for a migration-free upgrade.
+
 ## 1.0.0 - 2026-08-08
 
 - First public release.

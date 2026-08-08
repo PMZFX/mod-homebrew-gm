@@ -1,5 +1,5 @@
--- Homebrew GM 1.0.0
--- Copyright (C) 2026 HomebrewGM contributors
+-- Homebrew GM 1.0.1
+-- Copyright (C) 2026 PMZFX contributors
 -- GPL-2.0-or-later. See LICENSE.txt.
 
 HomebrewGM = HomebrewGM or {}
