@@ -4,7 +4,7 @@ set -euo pipefail
 project_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 server_source="$project_root/src/mod_homebrew_gm.cpp"
 addon_root="$project_root/client/HomebrewGM"
-expected_version="1.0.0"
+expected_version="1.0.1"
 
 fail()
 {
@@ -24,6 +24,10 @@ rg -q --fixed-strings "## Version: $expected_version" "$addon_root/HomebrewGM.to
     fail "TOC version is not $expected_version"
 rg -q --fixed-strings "Homebrew GM $expected_version" "$addon_root/HomebrewGM.lua" ||
     fail "Lua version is not $expected_version"
+rg -q --fixed-strings '## Title: Homebrew GM by PMZFX' "$addon_root/HomebrewGM.toc" ||
+    fail "TOC publisher branding is missing"
+rg -q --fixed-strings '## Author: PMZFX' "$addon_root/HomebrewGM.toc" ||
+    fail "TOC author is not PMZFX"
 
 if rg -n 'BotAutonomyDirector|sBotAutonomyDirector|Homebrew Azeroth' \
     "$project_root/src" "$addon_root"; then

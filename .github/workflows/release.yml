@@ -26,7 +26,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "$GITHUB_REF_NAME" \
-            --title "HomebrewGM ${GITHUB_REF_NAME#v}" \
+            --title "Homebrew GM ${GITHUB_REF_NAME#v} by PMZFX" \
             --generate-notes \
             dist/HomebrewGM-*.zip \
             dist/SHA256SUMS

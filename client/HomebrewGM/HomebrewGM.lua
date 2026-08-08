@@ -1,5 +1,5 @@
--- Homebrew GM 1.0.0
--- Copyright (C) 2026 HomebrewGM contributors
+-- Homebrew GM 1.0.1
+-- Copyright (C) 2026 PMZFX contributors
 -- GPL-2.0-or-later. See LICENSE.txt.
 
 HomebrewGM = HomebrewGM or {}
@@ -1517,6 +1517,10 @@ function HGM:BuildUI()
     local title = makeLabel(frame, "Homebrew GM", 16)
     title:SetPoint("TOPLEFT", 18, -18)
 
+    local publisher = makeLabel(frame, "by PMZFX", 10)
+    publisher:SetPoint("TOPLEFT", 18, -34)
+    publisher:SetTextColor(0.65, 0.65, 0.65)
+
     self.managedHeader = makeLabel(frame, "Managed player: |cffaaaaaanone|r")
     self.managedHeader:SetPoint("TOPLEFT", 145, -20)
     self.managedHeader:SetWidth(370)
@@ -1625,6 +1629,7 @@ function HGM:BuildMinimapButton()
     button:SetScript("OnEnter", function(self)
         GameTooltip:SetOwner(self, "ANCHOR_LEFT")
         GameTooltip:AddLine("Homebrew GM")
+        GameTooltip:AddLine("by PMZFX", 0.65, 0.65, 0.65)
         GameTooltip:AddLine("Left-click: open panel", 1, 1, 1)
         GameTooltip:AddLine("Drag: move button", 1, 1, 1)
         GameTooltip:AddLine("Right-click: reset position", 1, 1, 1)
@@ -1677,7 +1682,7 @@ events:SetScript("OnEvent", function(_, event, ...)
         HGM:BuildMinimapButton()
         HGM:HookAtlasLoot()
         HGM:BridgeStart()
-        chat("1.0.0 loaded. Use /hgm, the minimap gear, or middle-click an AtlasLoot item.")
+        chat("1.0.1 by PMZFX loaded. Use /hgm, the minimap gear, or middle-click an AtlasLoot item.")
     elseif event == "CHAT_MSG_SYSTEM" then
         HGM:ParseSystemMessage(...)
     elseif event == "CHAT_MSG_ADDON" then

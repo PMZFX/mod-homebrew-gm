@@ -1,9 +1,13 @@
-# HomebrewGM for AzerothCore + Playerbots
+# Homebrew GM
 
-HomebrewGM is a Wrath of the Lich King 3.3.5a addon and AzerothCore server
-module that puts frequently used GM tools behind a focused in-game interface.
-It is intended for private-server administrators who already run
+Homebrew GM by PMZFX is a Wrath of the Lich King 3.3.5a addon and AzerothCore
+server module that puts frequently used GM tools behind a focused in-game
+interface. It is intended for private-server administrators who already run
 [`mod-playerbots`](https://github.com/mod-playerbots/mod-playerbots).
+
+The addon folder, server module, configuration keys, bridge protocol, slash
+commands, and SavedVariables retain the established `HomebrewGM` name so
+existing installations can upgrade without migration work.
 
 The addon does not grant permissions. The server bridge accepts requests only
 from GM accounts, checks AzerothCore RBAC for every action, enforces target
@@ -75,7 +79,7 @@ mod-homebrew-gm loaded (protocol 2)
 
 ## Install the client addon
 
-Download `HomebrewGM-1.0.0.zip` from the
+Download `HomebrewGM-1.0.1.zip` from the
 [latest GitHub release](https://github.com/PMZFX/mod-homebrew-gm/releases/latest)
 and extract it into your WoW client's `Interface/AddOns` directory. The final
 layout must be:
@@ -164,7 +168,7 @@ Release archives are generated reproducibly:
 
 ```bash
 ./scripts/package-addon.sh
-sha256sum dist/HomebrewGM-1.0.0.zip
+sha256sum dist/HomebrewGM-1.0.1.zip
 ```
 
 Run all lightweight checks with:
@@ -175,4 +179,5 @@ Run all lightweight checks with:
 
 ## License
 
-HomebrewGM is licensed under GPL-2.0-or-later. AtlasLoot is not included.
+Homebrew GM by PMZFX is licensed under GPL-2.0-or-later. AtlasLoot is not
+included.

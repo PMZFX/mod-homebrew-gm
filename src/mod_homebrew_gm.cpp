@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2026 HomebrewGM contributors
+ * Copyright (C) 2026 PMZFX contributors
  * SPDX-License-Identifier: GPL-2.0-or-later
  */
 
